@@ -72,8 +72,12 @@ $ git push origin [branch name]
 
 2. どういった変更を加えたのかを説明する内容を記入
 
+![image](https://user-images.githubusercontent.com/48672394/77838380-54d95980-71ae-11ea-81e4-af35a218aa16.png)
+
 3. どのブランチからどのブランチにpull requestするかを確認する
 例:\
 developブランチからmasterブランチへのpull request
+
+![image](https://user-images.githubusercontent.com/48672394/77838382-5a36a400-71ae-11ea-9238-0b5aa1aca2a1.png)
 
 4. 「Create pull request」ボタンを押して、Pull Requestを作成
