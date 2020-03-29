@@ -68,6 +68,8 @@ $ git push origin [branch name]
 
 1. 右上の緑色の「Conpare & pull request」をクリック
 
+![image](https://user-images.githubusercontent.com/48672394/77838364-383d2180-71ae-11ea-8e16-0feee4c2a52b.png)
+
 2. どういった変更を加えたのかを説明する内容を記入
 
 3. どのブランチからどのブランチにpull requestするかを確認する
